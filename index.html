@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Autoklar AS | Bilpleie i Mjøndalen</title>
+<meta name="description" content="Autoklar AS tilbyr profesjonell bilpleie i Mjøndalen: vask, polering, keramisk coating, interiørrens og klargjøring. Ring 415 16 161 for booking.">
+<meta name="theme-color" content="#050505">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Hopp til innhold</a>
+
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="#hero" class="brand" aria-label="Autoklar AS, til toppen">
+      <img src="assets/logo.png" alt="Autoklar AS logo" class="brand-logo">
+    </a>
+    <nav class="nav-desktop" aria-label="Hovednavigasjon">
+      <a href="#tjenester">Tjenester</a>
+      <a href="#om-oss">Om oss</a>
+      <a href="#bilhandel">Bilhandel</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+    <a href="tel:+4741516161" class="nav-cta">Ring oss</a>
+    <button class="hamburger" id="hamburgerBtn" aria-label="Åpne meny" aria-expanded="false" aria-controls="mobileDrawer">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="drawer-scrim" id="drawerScrim"></div>
+<nav class="mobile-drawer" id="mobileDrawer" aria-label="Mobilmeny">
+  <button class="drawer-close" id="drawerCloseBtn" aria-label="Lukk meny">
+    <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 4l16 16M20 4L4 20"/></svg>
+  </button>
+  <div class="drawer-links">
+    <a href="#tjenester">Tjenester</a>
+    <a href="#om-oss">Om oss</a>
+    <a href="#bilhandel">Bilhandel</a>
+    <a href="#kontakt">Kontakt</a>
+  </div>
+  <div class="drawer-contact">
+    <a href="tel:+4741516161" class="btn btn-solid btn-block">Ring 415 16 161</a>
+    <a href="mailto:kontakt@autoklaras.no" class="btn btn-ghost btn-block">kontakt@autoklaras.no</a>
+  </div>
+</nav>
+
+<main id="main">
+
+  <section class="hero" id="hero">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <p class="eyebrow reveal-up">Bilpleie i Mjøndalen</p>
+      <h1 class="hero-title">
+        <span class="reveal-up">Bilen din.</span>
+        <span class="reveal-up accent-line">Helt <em>klar.</em></span>
+      </h1>
+      <p class="hero-lead reveal-up">
+        Autoklar AS tar hånd om bilen din med vask, polering, keramisk coating
+        og innvendig rens, alltid med solid håndverk og et resultat du kan se
+        med det samme.
+      </p>
+      <div class="hero-actions reveal-up">
+        <a href="#kontakt" class="btn btn-solid">Book time</a>
+        <a href="tel:+4741516161" class="btn btn-ghost">Ring 415 16 161</a>
+      </div>
+      <div class="hero-meta reveal-up">
+        <span>Strandveien 20A, Mjøndalen</span>
+        <span class="dot">•</span>
+        <span>Org. 936 734 227</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="om-oss">
+    <div class="about-inner">
+      <div class="about-media reveal-up">
+        <img src="assets/interior.jpg" alt="Rengjort bilinteriør, behandlet av Autoklar AS" loading="lazy">
+      </div>
+      <div class="about-copy">
+        <p class="section-kicker reveal-up">Om oss</p>
+        <h2 class="reveal-up">Det lille ekstra, hver gang</h2>
+        <p class="reveal-up">
+          AutoKlar er for deg som ønsker en profesjonell finish og et varig
+          resultat, en bil du er stolt av å kjøre. Vi kombinerer moderne
+          metoder, kvalitetsprodukter og solid fagkunnskap for å gi bilen din
+          nøyaktig den behandlingen den fortjener.
+        </p>
+        <p class="reveal-up">
+          Enten det gjelder klargjøring før salg, grundig inn- og utvendig
+          rengjøring, lakkforbedring eller sesongklart dekkskift, jobber vi
+          alltid etter høye standarder og med stor stolthet i håndverket.
+        </p>
+        <div class="about-stats reveal-up">
+          <div>
+            <strong>Lokalt</strong>
+            <span>Basert i Mjøndalen</span>
+          </div>
+          <div>
+            <strong>Alt på ett sted</strong>
+            <span>Vask, polering, coating, dekk</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="services" id="tjenester">
+    <div class="services-inner">
+      <p class="section-kicker reveal-up">Tjenester</p>
+      <h2 class="reveal-up">Velg behandlingen bilen trenger</h2>
+      <p class="services-lead reveal-up">Fra en rask oppfriskning til en full klargjøring med keramisk coating. Priser er veiledende og avtales endelig ved booking.</p>
+
+      <div class="tabs reveal-up" role="tablist" aria-label="Tjenestekategorier" id="serviceTabs"></div>
+      <div class="service-grid" id="serviceGrid"></div>
+    </div>
+  </section>
+
+  <section class="dealership" id="bilhandel">
+    <div class="dealership-inner reveal-up">
+      <div class="dealership-copy">
+        <p class="section-kicker">Bilhandel</p>
+        <h2>Finn din neste bil hos oss</h2>
+        <p>Vi formidler også kjøretøy gjennom Finn.no. Se hva vi har liggende ute akkurat nå, eller ta kontakt om du leter etter noe spesielt.</p>
+        <a href="https://www.finn.no/mobility/search/car?orgId=1246070" target="_blank" rel="noopener" class="btn btn-solid">Se biler på Finn.no</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="kontakt">
+    <div class="contact-inner">
+      <p class="section-kicker reveal-up">Kontakt</p>
+      <h2 class="reveal-up">Bestill time hos Autoklar</h2>
+      <p class="contact-lead reveal-up">Ring, send en e-post eller kom innom, så finner vi tid som passer.</p>
+
+      <div class="contact-grid reveal-up">
+        <a href="tel:+4741516161" class="contact-card">
+          <span class="contact-card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6.6 10.8c1.4 2.8 3.8 5.2 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.5.6.6 0 1 .5 1 1.1v3.4c0 .6-.5 1-1.1 1C10.5 21.1 2.9 13.5 2.9 4.3c0-.6.5-1.1 1-1.1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.5.1.4 0 .8-.3 1.1L6.6 10.8z"/></svg>
+          </span>
+          <span class="contact-card-label">Ring oss</span>
+          <span class="contact-card-value">415 16 161</span>
+        </a>
+        <a href="mailto:kontakt@autoklaras.no" class="contact-card">
+          <span class="contact-card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+          </span>
+          <span class="contact-card-label">Send e-post</span>
+          <span class="contact-card-value">kontakt@autoklaras.no</span>
+        </a>
+        <a href="https://www.google.com/maps/place/Strandveien+20A,+3050+Mj%C3%B8ndalen/@59.7511128,10.0113688,17z/data=!3m1!4b1!4m6!3m5!1s0x46412139ae83c107:0x8d2177f9df39f46b!8m2!3d59.7511128!4d10.0139437" target="_blank" rel="noopener" class="contact-card">
+          <span class="contact-card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6.2-7-11a7 7 0 1114 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          </span>
+          <span class="contact-card-label">Finn oss</span>
+          <span class="contact-card-value">Strandveien 20A, Mjøndalen</span>
+        </a>
+      </div>
+
+      <div class="map-embed reveal-up">
+        <iframe
+          src="https://www.google.com/maps?q=Strandveien+20A,+3050+Mj%C3%B8ndalen&output=embed"
+          width="100%" height="100%" style="border:0" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Kart til Autoklar AS, Strandveien 20A, Mjøndalen"></iframe>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <img src="assets/logo.png" alt="Autoklar AS logo" class="footer-logo">
+      <p>Strandveien 20A, 3050 Mjøndalen</p>
+      <p>Org. 936 734 227</p>
+    </div>
+    <div class="footer-links">
+      <p class="footer-heading">Kontakt</p>
+      <a href="tel:+4741516161">415 16 161</a>
+      <a href="mailto:kontakt@autoklaras.no">kontakt@autoklaras.no</a>
+      <a href="https://www.instagram.com/autoklaras/" target="_blank" rel="noopener">@autoklaras</a>
+    </div>
+    <div class="footer-links">
+      <p class="footer-heading">Snarveier</p>
+      <a href="#tjenester">Tjenester</a>
+      <a href="#om-oss">Om oss</a>
+      <a href="#bilhandel">Bilhandel</a>
+      <a href="#kontakt">Kontakt</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 Autoklar AS</p>
+    <p>Nettside levert av <a href="https://dmarketing.no" target="_blank" rel="noopener">Dietrichs Marketing</a></p>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
